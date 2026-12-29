@@ -1,0 +1,12 @@
+{
+  "name": "skill-company",
+  "description": "Skills made by the skill company",
+  "owner": { "name": "ahmedhadi155" },
+  "plugins": [
+    {
+      "name": "content-sales-skills",
+      "source": "./",
+      "description": "Claude skills for content creation and selling."
+    }
+  ]
+}
